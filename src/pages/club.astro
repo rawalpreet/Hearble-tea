@@ -1,0 +1,15 @@
+---
+import SiteLayout from '../components/SiteLayout.astro';
+---
+<SiteLayout title="EKASHAA Tea Club | Asha Tea Company" description="Join the EKASHAA Tea Club demo list for notes and tea updates.">
+  <section class="wrap grid gap-10 py-12 md:grid-cols-2 md:py-20">
+    <div><p class="eyebrow">The tea club</p><h1 class="mt-3">A little closer to the leaf.</h1><p class="muted mt-5 text-lg">Join our sample club list for occasional notes about tea, botanicals and new blends. This demo stores your details only in this browser.</p><ul class="mt-6 list-disc space-y-2 pl-5"><li>Thoughtful tea notes</li><li>Seasonal inspiration</li><li>No promised benefits or health claims</li></ul></div>
+    <form class="card p-6 sm:p-8" data-local-form="member"><h2 class="serif">Join the club</h2><p class="muted mt-2 text-sm">Clearly fake details are welcome.</p>
+      <div class="field"><label for="club-name">Name</label><input id="club-name" name="name" required autocomplete="name" placeholder="Asha Sample"></div>
+      <div class="field"><label for="club-email">Email</label><input id="club-email" name="email" required type="email" placeholder="asha@example.test"></div>
+      <div class="field"><label for="club-phone">Phone (optional)</label><input id="club-phone" name="phone" type="tel" placeholder="90000 10003"></div>
+      <label class="flex gap-2 text-sm"><input type="checkbox" name="consent" value="yes" required><span>I agree to this browser-only club demo. No marketing message is sent.</span></label>
+      <button class="btn mt-5 w-full" type="submit">Join the demo club</button><p class="mt-3 text-sm" role="status" data-form-feedback></p>
+    </form>
+  </section>
+</SiteLayout>

@@ -1,0 +1,52 @@
+---
+import SiteLayout from '../../components/SiteLayout.astro';
+import ProductArt from '../../components/ProductArt.astro';
+import ProductCard from '../../components/ProductCard.astro';
+import { products } from '../../data/products';
+import { blogs } from '../../data/blogs';
+export function getStaticPaths() {
+  return products.map((product) => ({ params: { slug: product.slug }, props: { product } }));
+}
+const { product } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const relatedProducts = products.filter((item) => item.id !== product.id && item.category === product.category).slice(0, 3);
+const relatedBlogs = blogs.filter((blog) => product.blogSlugs.includes(blog.slug));
+const canonical = new URL(`${base}product/${product.slug}/`, Astro.site);
+const productSchema = {
+  '@context': 'https://schema.org', '@type': 'Product', name: product.name,
+  description: product.description, brand: { '@type': 'Brand', name: 'EKASHAA' },
+  offers: product.variants.map((variant) => ({
+    '@type': 'Offer', priceCurrency: 'INR', price: variant.price, name: variant.label,
+    availability: product.stock > 0 ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
+  })),
+};
+const breadcrumbSchema = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+  { '@type': 'ListItem', position: 1, name: 'Home', item: new URL(base, Astro.site).href },
+  { '@type': 'ListItem', position: 2, name: 'Shop', item: new URL(`${base}shop/`, Astro.site).href },
+  { '@type': 'ListItem', position: 3, name: product.name, item: canonical.href },
+] };
+---
+<SiteLayout title={`${product.name} | EKASHAA`} description={product.description} breadcrumbs={[{ label: 'Shop', href: `${base}shop/` }, { label: product.name }]}>
+  <script type="application/ld+json" set:html={JSON.stringify(productSchema)}></script>
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)}></script>
+  <section class="wrap grid gap-9 py-8 md:grid-cols-2 md:py-14" data-product-detail data-product-id={product.id}>
+    <ProductArt tone={product.color} label={`Original botanical illustration for ${product.name}`} />
+    <div class="py-2">
+      <p class="eyebrow">{product.category} · EKASHAA</p><h1 class="mt-3 text-5xl" data-detail-name>{product.name}</h1>
+      <p class="mt-5 text-lg" data-detail-tagline>{product.tagline}</p><p class="muted mt-3" data-detail-description>{product.description}</p>
+      <form class="mt-7 max-w-md" data-product-add-form>
+        <input type="hidden" name="productId" value={product.id}>
+        <div class="field"><label for="variant">Choose an option</label><select id="variant" name="variant">{product.variants.map((variant) => <option value={variant.label}>{variant.label} · ₹{variant.price}</option>)}</select></div>
+        <div class="field max-w-32"><label for="quantity">Quantity</label><input id="quantity" name="quantity" type="number" min="1" max="99" value="1"></div>
+        <p class="mb-3 text-sm text-[#64736a]" data-detail-stock>In stock ({product.stock} available in demo)</p>
+        <button class="btn w-full" type="submit">Add to demo bag</button><p class="mt-2 text-sm" role="status" data-cart-feedback></p>
+      </form>
+      <p class="mt-5 text-xs text-[#64736a]">Options and prices are sample demo data. For range-priced products, pack sizes are not confirmed.</p>
+      <div class="mt-6 border-t border-[#dedfd3] pt-5"><h2 class="serif text-2xl">Blend notes</h2><ul class="mt-3 list-disc space-y-1 pl-5">{product.ingredients.map((ingredient) => <li>{ingredient}</li>)}</ul></div>
+      <p class="mt-6 border-l-2 border-[#d89032] bg-[#f0ecdf] p-4 text-sm"><strong>Food disclaimer.</strong> Tea is a food and is not intended to prevent, treat or cure any disease. Information on this page is general lifestyle education, not medical advice. Check ingredients and consult a qualified professional if needed.</p>
+      <p class="mt-4 text-xs">FSSAI 11526997000397</p>
+    </div>
+  </section>
+  {relatedBlogs.length > 0 && <section class="bg-[#e9eadf] py-12"><div class="wrap"><p class="eyebrow">From the journal</p><h2 class="mt-3 text-4xl">A little more to read.</h2><div class="mt-6 grid gap-4 sm:grid-cols-2">{relatedBlogs.map((blog) => <a class="card p-5 no-underline" href={`${base}journal/${blog.slug}/`}><p class="eyebrow">{blog.readTime}</p><h3 class="serif mt-2">{blog.title}</h3><p class="muted mt-2 text-sm">{blog.excerpt}</p></a>)}</div></div></section>}
+  {relatedProducts.length > 0 && <section class="wrap section"><p class="eyebrow">The rest of the shelf</p><h2 class="mt-3">You might also like.</h2><div class="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{relatedProducts.map((item) => <ProductCard product={item} />)}</div></section>}
+</SiteLayout>

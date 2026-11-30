@@ -1,0 +1,19 @@
+---
+import SiteLayout from '../components/SiteLayout.astro';
+---
+<SiteLayout title="Contact Asha Tea Company | EKASHAA" description="Contact Asha Tea Company, Mumbai by phone or email. Demo enquiries stay in this browser.">
+  <section class="wrap grid gap-10 py-12 md:grid-cols-2 md:py-20">
+    <div><p class="eyebrow">We'd love to hear from you</p><h1 class="mt-3">Say hello.</h1><p class="muted mt-5">A question about the tea shelf, a bulk enquiry, or just a note? Reach the team using the details below.</p>
+      <div class="mt-7 space-y-4"><p><strong>Phone</strong><br><a href="tel:+919082650573">+91 90826 50573</a></p><p><strong>General enquiries</strong><br><a href="mailto:ashateacompany01@gmail.com">ashateacompany01@gmail.com</a></p><p><strong>Bulk orders</strong><br><a href="mailto:info@ashateacompany.com">info@ashateacompany.com</a></p></div>
+      <p class="mt-7 text-sm">Asha Tea Company · Mumbai<br>FSSAI 11526997000397</p>
+    </div>
+    <form class="card p-6" data-local-form="enquiry"><h2 class="serif">Send a demo enquiry</h2><p class="muted mt-2 text-sm">Your message is saved only in this browser demo. It is not sent.</p>
+      <div class="field"><label for="contact-name">Name</label><input id="contact-name" name="name" required placeholder="Mira Sample"></div>
+      <div class="field"><label for="contact-phone">Phone</label><input id="contact-phone" name="phone" type="tel" required placeholder="90000 10001"></div>
+      <div class="field"><label for="contact-email">Email</label><input id="contact-email" name="email" type="email" required placeholder="mira@example.test"></div>
+      <div class="field"><label for="contact-topic">Topic</label><select id="contact-topic" name="topic"><option>Product question</option><option>Bulk order</option><option>Other enquiry</option></select></div>
+      <div class="field"><label for="contact-message">Message</label><textarea id="contact-message" name="message" required></textarea></div>
+      <button class="btn" type="submit">Save demo enquiry</button><p class="mt-3 text-sm" role="status" data-form-feedback></p>
+    </form>
+  </section>
+</SiteLayout>

@@ -1,0 +1,13 @@
+---
+const { tone = 'sage', label = 'Illustrated tea leaves' } = Astro.props;
+---
+<div class={`product-art art-${tone}`} role="img" aria-label={label}>
+  <svg viewBox="0 0 280 210" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M140 183C141 143 136 92 141 35" stroke="#315B3F" stroke-width="2"/>
+    <path d="M140 143C91 148 63 120 62 81C102 79 135 99 140 143Z" fill="#73916B" stroke="#315B3F" stroke-width="2"/>
+    <path d="M141 112C187 114 218 88 218 52C180 49 150 69 141 112Z" fill="#A2B38A" stroke="#315B3F" stroke-width="2"/>
+    <path d="M139 83C111 77 97 55 103 29C130 34 145 52 139 83Z" fill="#C5AE72" stroke="#315B3F" stroke-width="2"/>
+    <path d="M82 89L131 134M202 61L151 103M112 39L136 73" stroke="#315B3F" stroke-width="1.5"/>
+    <circle cx="142" cy="176" r="6" fill="#D89032"/>
+  </svg>
+</div>

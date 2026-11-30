@@ -1,0 +1,21 @@
+---
+import SiteLayout from '../components/SiteLayout.astro';
+import ProductArt from '../components/ProductArt.astro';
+import { products } from '../data/products';
+const base = import.meta.env.BASE_URL;
+---
+<SiteLayout title="Build a tea bundle | EKASHAA" description="Create a demo tea bundle from the EKASHAA shelf. Best eligible pack offer is applied at checkout.">
+  <section class="wrap section">
+    <p class="eyebrow">Make it yours</p><h1 class="mt-3">Build a little bundle.</h1>
+    <p class="muted mt-4 max-w-2xl">Pick the teas you would like to explore. Add one of each selected blend; quantities can be adjusted in your bag.</p>
+    <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      {products.map((product) => <label class="card cursor-pointer p-4 transition hover:-translate-y-1">
+        <input class="mr-2" type="checkbox" value={product.id} data-bundle-select data-variant={product.variants[0].label} aria-label={`Add ${product.name} to bundle`}>
+        <span class="font-bold">{product.name}</span><span class="block text-sm text-[#64736a]">{product.variants[0].label} · ₹{product.variants[0].price}</span>
+      </label>)}
+    </div>
+    <div class="card mt-7 flex flex-wrap items-center justify-between gap-4 p-5"><span data-bundle-count>0 selected</span><span class="muted text-sm">3 packs save 10% · 4 packs save 15%</span><button class="btn" type="button" data-bundle-add>Add selected to bag</button></div>
+    <p class="mt-3 text-sm" role="status" data-cart-feedback></p>
+    <div class="mt-7 rounded-sm bg-[#e9eadf] p-5"><p class="eyebrow">Build your own, your way</p><p class="mt-2 text-sm">Each selected tea is added as a single pack. Choose options or change quantities in the bag before checkout. No real order will be placed.</p></div>
+  </section>
+</SiteLayout>

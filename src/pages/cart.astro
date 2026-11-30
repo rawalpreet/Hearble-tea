@@ -1,0 +1,7 @@
+---
+import SiteLayout from '../components/SiteLayout.astro';
+const base = import.meta.env.BASE_URL;
+---
+<SiteLayout title="Your bag | EKASHAA" description="Review the teas in your EKASHAA demo bag before checkout. No real orders or payments.">
+  <section class="wrap section"><p class="eyebrow">Your selection</p><h1 class="mt-3">The demo bag.</h1><p class="muted mt-4">Nothing leaves this browser demo.</p><div class="mt-8" data-cart-root aria-live="polite"></div><p class="mt-5 text-sm"><a class="underline" href={`${base}shop/`}>Continue exploring</a></p></section>
+</SiteLayout>

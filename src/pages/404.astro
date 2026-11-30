@@ -1,0 +1,7 @@
+---
+import SiteLayout from '../components/SiteLayout.astro';
+const base = import.meta.env.BASE_URL;
+---
+<SiteLayout title="Page not found | EKASHAA" description="This EKASHAA demo page could not be found.">
+  <section class="wrap section text-center"><p class="eyebrow">A wrong turn on the trail</p><h1 class="mt-3">This page wandered off.</h1><p class="muted mt-4">The page may have moved or the address may be mistyped.</p><a class="btn mt-6" href={`${base}`}>Return home</a></section>
+</SiteLayout>

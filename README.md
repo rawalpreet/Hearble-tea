@@ -1,43 +1,45 @@
-# Astro Starter Kit: Minimal
+# EKASHAA — Tea that travels
+
+An original, mobile-first static demo storefront for EKASHAA by Asha Tea Company, Mumbai. Product and article content lives in `src/data/`; shopping, checkout, admin edits, offers and sample records run entirely in browser localStorage.
+
+> **Demo only. No real orders or payments.** Do not enter real customer or payment information.
+
+## Local development
+
+Requirements: Node.js 24 and npm.
 
 ```sh
-npm create astro@latest -- --template minimal
+npm ci
+npm run dev
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Open the local URL printed by Astro. Build and preview the static site with:
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
+```sh
+npm run build
+npm run preview
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## GitHub Pages deployment
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+1. Push this project to a GitHub repository named `Hearble-tea`, on the `main` branch.
+2. In **Settings → Pages**, set the source to **GitHub Actions**.
+3. The workflow at `.github/workflows/deploy.yml` installs dependencies, builds `dist/`, and deploys on each push to `main`.
+4. The project is configured with `base: '/Hearble-tea'` and will be served at `https://<github-user>.github.io/Hearble-tea/`.
+5. If the repository name changes, update `base` in `astro.config.mjs`, every absolute URL in `public/sitemap.xml`, and the corresponding canonical `site` origin before deployment.
 
-Any static assets, like images, can be placed in the `public/` directory.
+Every built page is marked `noindex,nofollow`. Replace the example canonical origin in Astro config and the sitemap, then review [docs/go-live.md](./docs/go-live.md) before any production launch.
 
-## 🧞 Commands
+## Demo routes
 
-All commands are run from the root of the project, from a terminal:
+- Shop, product detail, bundle, bag and checkout
+- Simulated Razorpay/COD, local order confirmation and local order tracking
+- Offers and browser-only discount codes
+- Tea Club, consent-based email form, journal, FAQ, story, contact and policy placeholders
+- `/admin/` — labelled **Demo back end**; changes remain in the current browser
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+Use the fake sample tracking number `DEMO-1001` to view a sample order. Admin product records, order statuses, stock, discount codes and contact submissions are not shared across browsers and are not secure.
 
-## 👀 Want to learn more?
+## Content and safety
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Unconfirmed product ingredients are marked “To be confirmed”. Price options are labeled Option A / Option B when pack sizes are unknown. This site makes no disease prevention, treatment or cure claims and contains no customer reviews or health-study claims. Illustrations are original SVG placeholders intended to be replaced with approved product photography.

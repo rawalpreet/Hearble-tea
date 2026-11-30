@@ -1,0 +1,201 @@
+﻿ID,Cluster,Working title,Type,Draft target keyword (validate),Product/shop link,Link to pillar,Link to related post,Publish order,Status
+1,Herbal tea basics,What is a herbal infusion,pillar,what is a herbal infusion,herbal tea,/shop,(pillar: link to all 24 supporting posts),herbal infusion vs true tea,1,Planned
+26,Ingredients,Tulsi in Indian kitchens,pillar,tulsi in Indian kitchens,tulsi ginger turmeric tea,/products/daily-immunity-tea,(pillar: link to all 24 supporting posts),holy basil flavour guide,2,Planned
+51,Ayurveda and daily routine,Introduction to Ayurveda,pillar,introduction to Ayurveda,ayurveda daily routine,/products/daily-immunity-tea,(pillar: link to all 24 supporting posts),dinacharya morning routine,3,Planned
+76,Preventive wellness habits,What preventive health care means,pillar,what preventive health care means,preventive health care habits,/products/digestive-fibre-infusion,(pillar: link to all 24 supporting posts),why regular check ups matter,4,Planned
+101,Calm and evenings,Creating a bedtime ritual,pillar,creating a bedtime ritual,caffeine free evening tea,/products/calm-relax-herbal-blend,(pillar: link to all 24 supporting posts),caffeine free drinks for evenings,5,Planned
+126,Tea that travels,Packing tea for flights,pillar,packing tea for flights,tea that travels,/shop,(pillar: link to all 24 supporting posts),tea in a hotel room,6,Planned
+151,"Chai, kahwa and recipes",Classic kahwa recipe,pillar,classic kahwa recipe,kashmiri kahwa recipe,/products/kashmiri-kahwa,(pillar: link to all 24 supporting posts),iced kahwa,7,Planned
+176,"Gifting, hair care and club",Wellness tea gifting guide,pillar,wellness tea gifting guide,wellness tea gifts,/products/hair-scalp-herbal-blend,(pillar: link to all 24 supporting posts),Diwali tea hamper,8,Planned
+2,Herbal tea basics,Herbal infusion vs true tea,supporting,herbal infusion vs true tea,herbal infusion vs true tea,/shop,what is a herbal infusion,how to brew herbal tea,9,Planned
+27,Ingredients,Holy basil flavour guide,supporting,holy basil flavour guide,holy basil flavour guide,/products/daily-immunity-tea,tulsi in Indian kitchens,ginger in tea,10,Planned
+52,Ayurveda and daily routine,Dinacharya morning routine,supporting,dinacharya morning routine,dinacharya morning routine,/products/daily-immunity-tea,introduction to Ayurveda,evening routine in Ayurveda,11,Planned
+77,Preventive wellness habits,Why regular check ups matter,supporting,why regular check ups matter,why regular check ups matter,/products/digestive-fibre-infusion,what preventive health care means,sleep hygiene basics,12,Planned
+102,Calm and evenings,Caffeine free drinks for evenings,supporting,caffeine free drinks for evenings,caffeine free drinks for evenings,/products/calm-relax-herbal-blend,creating a bedtime ritual,unwinding after work,13,Planned
+127,Tea that travels,Tea in a hotel room,supporting,tea in a hotel room,tea in a hotel room,/shop,packing tea for flights,train journey tea kit,14,Planned
+152,"Chai, kahwa and recipes",Iced kahwa,supporting,iced kahwa,iced kahwa,/products/kashmiri-kahwa,classic kahwa recipe,kahwa vs masala chai,15,Planned
+177,"Gifting, hair care and club",Diwali tea hamper,supporting,Diwali tea hamper,Diwali tea hamper,/products/hair-scalp-herbal-blend,wellness tea gifting guide,wedding favour ideas,16,Planned
+3,Herbal tea basics,How to brew herbal tea,supporting,how to brew herbal tea,how to brew herbal tea,/shop,what is a herbal infusion,how long to steep botanicals,17,Planned
+28,Ingredients,Ginger in tea,supporting,ginger in tea,ginger in tea,/products/daily-immunity-tea,tulsi in Indian kitchens,fresh vs dried ginger,18,Planned
+53,Ayurveda and daily routine,Evening routine in Ayurveda,supporting,evening routine in Ayurveda,evening routine in Ayurveda,/products/daily-immunity-tea,introduction to Ayurveda,the idea of the three doshas,19,Planned
+78,Preventive wellness habits,Sleep hygiene basics,supporting,sleep hygiene basics,sleep hygiene basics,/products/digestive-fibre-infusion,what preventive health care means,hydration through the day,20,Planned
+103,Calm and evenings,Unwinding after work,supporting,unwinding after work,unwinding after work,/products/calm-relax-herbal-blend,creating a bedtime ritual,reducing phone use at night,21,Planned
+128,Tea that travels,Train journey tea kit,supporting,train journey tea kit,train journey tea kit,/shop,packing tea for flights,road trip flask guide,22,Planned
+153,"Chai, kahwa and recipes",Kahwa vs masala chai,supporting,kahwa vs masala chai,kahwa vs masala chai,/products/kashmiri-kahwa,classic kahwa recipe,serving kahwa to guests,23,Planned
+178,"Gifting, hair care and club",Wedding favour ideas,supporting,wedding favour ideas,wedding favour ideas,/products/hair-scalp-herbal-blend,wellness tea gifting guide,corporate gifting with tea,24,Planned
+4,Herbal tea basics,How long to steep botanicals,supporting,how long to steep botanicals,how long to steep botanicals,/shop,what is a herbal infusion,water temperature for herbal blends,25,Planned
+29,Ingredients,Fresh vs dried ginger,supporting,fresh vs dried ginger,fresh vs dried ginger,/products/daily-immunity-tea,tulsi in Indian kitchens,turmeric flavour in infusions,26,Planned
+54,Ayurveda and daily routine,The idea of the three doshas,supporting,the idea of the three doshas,the idea of the three doshas,/products/daily-immunity-tea,introduction to Ayurveda,ritucharya seasonal living,27,Planned
+79,Preventive wellness habits,Hydration through the day,supporting,hydration through the day,hydration through the day,/products/digestive-fibre-infusion,what preventive health care means,fibre in an Indian diet,28,Planned
+104,Calm and evenings,Reducing phone use at night,supporting,reducing phone use at night,reducing phone use at night,/products/calm-relax-herbal-blend,creating a bedtime ritual,a quiet corner at home,29,Planned
+129,Tea that travels,Road trip flask guide,supporting,road trip flask guide,road trip flask guide,/shop,packing tea for flights,travel mug cleaning,30,Planned
+154,"Chai, kahwa and recipes",Serving kahwa to guests,supporting,serving kahwa to guests,serving kahwa to guests,/products/kashmiri-kahwa,classic kahwa recipe,history of kahwa,31,Planned
+179,"Gifting, hair care and club",Corporate gifting with tea,supporting,corporate gifting with tea,corporate gifting with tea,/products/hair-scalp-herbal-blend,wellness tea gifting guide,new home gift box,32,Planned
+5,Herbal tea basics,Water temperature for herbal blends,supporting,water temperature for herbal blends,water temperature for herbal blends,/shop,what is a herbal infusion,caffeine in tea and infusions,33,Planned
+30,Ingredients,Turmeric flavour in infusions,supporting,turmeric flavour in infusions,turmeric flavour in infusions,/products/daily-immunity-tea,tulsi in Indian kitchens,ashwagandha: what to know before use,34,Planned
+55,Ayurveda and daily routine,Ritucharya seasonal living,supporting,ritucharya seasonal living,ritucharya seasonal living,/products/daily-immunity-tea,introduction to Ayurveda,mindful drinking,35,Planned
+80,Preventive wellness habits,Fibre in an Indian diet,supporting,fibre in an Indian diet,fibre in an Indian diet,/products/digestive-fibre-infusion,what preventive health care means,mindful after meal habits,36,Planned
+105,Calm and evenings,A quiet corner at home,supporting,a quiet corner at home,a quiet corner at home,/products/calm-relax-herbal-blend,creating a bedtime ritual,reading and tea,37,Planned
+130,Tea that travels,Travel mug cleaning,supporting,travel mug cleaning,travel mug cleaning,/shop,packing tea for flights,tea bags vs loose leaf on trips,38,Planned
+155,"Chai, kahwa and recipes",History of kahwa,supporting,history of kahwa,history of kahwa,/products/kashmiri-kahwa,classic kahwa recipe,masala chai at home,39,Planned
+180,"Gifting, hair care and club",New home gift box,supporting,new home gift box,new home gift box,/products/hair-scalp-herbal-blend,wellness tea gifting guide,gift for parents,40,Planned
+6,Herbal tea basics,Caffeine in tea and infusions,supporting,caffeine in tea and infusions,caffeine in tea and infusions,/shop,what is a herbal infusion,loose leaf vs tea bags,41,Planned
+31,Ingredients,Ashwagandha: what to know before use,supporting,ashwagandha: what to know before use,ashwagandha: what to know before use,/products/daily-immunity-tea,tulsi in Indian kitchens,green tea leaves explained,42,Planned
+56,Ayurveda and daily routine,Mindful drinking,supporting,mindful drinking,mindful drinking,/products/daily-immunity-tea,introduction to Ayurveda,warm drinks in Indian tradition,43,Planned
+81,Preventive wellness habits,Mindful after meal habits,supporting,mindful after meal habits,mindful after meal habits,/products/digestive-fibre-infusion,what preventive health care means,walking after meals,44,Planned
+106,Calm and evenings,Reading and tea,supporting,reading and tea,reading and tea,/products/calm-relax-herbal-blend,creating a bedtime ritual,evening music and tea,45,Planned
+131,Tea that travels,Tea bags vs loose leaf on trips,supporting,tea bags vs loose leaf on trips,tea bags vs loose leaf on trips,/shop,packing tea for flights,carrying spices abroad: check the rules,46,Planned
+156,"Chai, kahwa and recipes",Masala chai at home,supporting,masala chai at home,masala chai at home,/products/kashmiri-kahwa,classic kahwa recipe,using tea masala well,47,Planned
+181,"Gifting, hair care and club",Gift for parents,supporting,gift for parents,gift for parents,/products/hair-scalp-herbal-blend,wellness tea gifting guide,gift for a colleague,48,Planned
+7,Herbal tea basics,Loose leaf vs tea bags,supporting,loose leaf vs tea bags,loose leaf vs tea bags,/shop,what is a herbal infusion,how to store herbal tea,49,Planned
+32,Ingredients,Green tea leaves explained,supporting,green tea leaves explained,green tea leaves explained,/products/daily-immunity-tea,tulsi in Indian kitchens,catechins and steeping,50,Planned
+57,Ayurveda and daily routine,Warm drinks in Indian tradition,supporting,warm drinks in Indian tradition,warm drinks in Indian tradition,/products/daily-immunity-tea,introduction to Ayurveda,kitchen spices in Ayurveda,51,Planned
+82,Preventive wellness habits,Walking after meals,supporting,walking after meals,walking after meals,/products/digestive-fibre-infusion,what preventive health care means,balanced thali ideas,52,Planned
+107,Calm and evenings,Evening music and tea,supporting,evening music and tea,evening music and tea,/products/calm-relax-herbal-blend,creating a bedtime ritual,setting up a restful bedroom,53,Planned
+132,Tea that travels,Carrying spices abroad: check the rules,supporting,carrying spices abroad: check the rules,carrying spices abroad: check the rules,/shop,packing tea for flights,office desk tea kit,54,Planned
+157,"Chai, kahwa and recipes",Using tea masala well,supporting,using tea masala well,using tea masala well,/products/kashmiri-kahwa,classic kahwa recipe,ginger chai method,55,Planned
+182,"Gifting, hair care and club",Gift for a colleague,supporting,gift for a colleague,gift for a colleague,/products/hair-scalp-herbal-blend,wellness tea gifting guide,gift for a book lover,56,Planned
+8,Herbal tea basics,How to store herbal tea,supporting,how to store herbal tea,how to store herbal tea,/shop,what is a herbal infusion,how to read a tea label,57,Planned
+33,Ingredients,Catechins and steeping,supporting,catechins and steeping,catechins and steeping,/products/daily-immunity-tea,tulsi in Indian kitchens,bael fruit introduction,58,Planned
+58,Ayurveda and daily routine,Kitchen spices in Ayurveda,supporting,kitchen spices in Ayurveda,kitchen spices in Ayurveda,/products/daily-immunity-tea,introduction to Ayurveda,Ayurveda and modern evidence,59,Planned
+83,Preventive wellness habits,Balanced thali ideas,supporting,balanced thali ideas,balanced thali ideas,/products/digestive-fibre-infusion,what preventive health care means,cutting back on added sugar,60,Planned
+108,Calm and evenings,Setting up a restful bedroom,supporting,setting up a restful bedroom,setting up a restful bedroom,/products/calm-relax-herbal-blend,creating a bedtime ritual,weekend slow evenings,61,Planned
+133,Tea that travels,Office desk tea kit,supporting,office desk tea kit,office desk tea kit,/shop,packing tea for flights,hostel tea setup,62,Planned
+158,"Chai, kahwa and recipes",Ginger chai method,supporting,ginger chai method,ginger chai method,/products/kashmiri-kahwa,classic kahwa recipe,cardamom chai method,63,Planned
+183,"Gifting, hair care and club",Gift for a book lover,supporting,gift for a book lover,gift for a book lover,/products/hair-scalp-herbal-blend,wellness tea gifting guide,gift wrapping without waste,64,Planned
+9,Herbal tea basics,How to read a tea label,supporting,how to read a tea label,how to read a tea label,/shop,what is a herbal infusion,iced herbal tea method,65,Planned
+34,Ingredients,Bael fruit introduction,supporting,bael fruit introduction,bael fruit introduction,/products/daily-immunity-tea,tulsi in Indian kitchens,fennel seed infusion,66,Planned
+59,Ayurveda and daily routine,Ayurveda and modern evidence,supporting,Ayurveda and modern evidence,Ayurveda and modern evidence,/products/daily-immunity-tea,introduction to Ayurveda,building a calm morning,67,Planned
+84,Preventive wellness habits,Cutting back on added sugar,supporting,cutting back on added sugar,cutting back on added sugar,/products/digestive-fibre-infusion,what preventive health care means,caffeine timing and sleep,68,Planned
+109,Calm and evenings,Weekend slow evenings,supporting,weekend slow evenings,weekend slow evenings,/products/calm-relax-herbal-blend,creating a bedtime ritual,tea for a solo evening,69,Planned
+134,Tea that travels,Hostel tea setup,supporting,hostel tea setup,hostel tea setup,/shop,packing tea for flights,pilgrimage packing,70,Planned
+159,"Chai, kahwa and recipes",Cardamom chai method,supporting,cardamom chai method,cardamom chai method,/products/kashmiri-kahwa,classic kahwa recipe,kadak chai method,71,Planned
+184,"Gifting, hair care and club",Gift wrapping without waste,supporting,gift wrapping without waste,gift wrapping without waste,/products/hair-scalp-herbal-blend,wellness tea gifting guide,how bundles work,72,Planned
+10,Herbal tea basics,Iced herbal tea method,supporting,iced herbal tea method,iced herbal tea method,/shop,what is a herbal infusion,cold brew botanicals,73,Planned
+35,Ingredients,Fennel seed infusion,supporting,fennel seed infusion,fennel seed infusion,/products/daily-immunity-tea,tulsi in Indian kitchens,cinnamon types and flavour,74,Planned
+60,Ayurveda and daily routine,Building a calm morning,supporting,building a calm morning,building a calm morning,/products/daily-immunity-tea,introduction to Ayurveda,screen free tea break,75,Planned
+85,Preventive wellness habits,Caffeine timing and sleep,supporting,caffeine timing and sleep,caffeine timing and sleep,/products/digestive-fibre-infusion,what preventive health care means,stress breaks at work,76,Planned
+110,Calm and evenings,Tea for a solo evening,supporting,tea for a solo evening,tea for a solo evening,/products/calm-relax-herbal-blend,creating a bedtime ritual,conversation over tea,77,Planned
+135,Tea that travels,Pilgrimage packing,supporting,pilgrimage packing,pilgrimage packing,/shop,packing tea for flights,mountain holiday ritual,78,Planned
+160,"Chai, kahwa and recipes",Kadak chai method,supporting,kadak chai method,kadak chai method,/products/kashmiri-kahwa,classic kahwa recipe,chai for twenty guests,79,Planned
+185,"Gifting, hair care and club",How bundles work,supporting,how bundles work,how bundles work,/products/hair-scalp-herbal-blend,wellness tea gifting guide,buy three blends guide,80,Planned
+11,Herbal tea basics,Cold brew botanicals,supporting,cold brew botanicals,cold brew botanicals,/shop,what is a herbal infusion,common brewing mistakes,81,Planned
+36,Ingredients,Cinnamon types and flavour,supporting,cinnamon types and flavour,cinnamon types and flavour,/products/daily-immunity-tea,tulsi in Indian kitchens,acacia gum as a fibre source,82,Planned
+61,Ayurveda and daily routine,Screen free tea break,supporting,screen free tea break,screen free tea break,/products/daily-immunity-tea,introduction to Ayurveda,journaling with tea,83,Planned
+86,Preventive wellness habits,Stress breaks at work,supporting,stress breaks at work,stress breaks at work,/products/digestive-fibre-infusion,what preventive health care means,desk stretching routine,84,Planned
+111,Calm and evenings,Conversation over tea,supporting,conversation over tea,conversation over tea,/products/calm-relax-herbal-blend,creating a bedtime ritual,loneliness and shared cups,85,Planned
+136,Tea that travels,Mountain holiday ritual,supporting,mountain holiday ritual,mountain holiday ritual,/shop,packing tea for flights,beach holiday iced infusion,86,Planned
+161,"Chai, kahwa and recipes",Chai for twenty guests,supporting,chai for twenty guests,chai for twenty guests,/products/kashmiri-kahwa,classic kahwa recipe,hotel style tea ratios,87,Planned
+186,"Gifting, hair care and club",Buy three blends guide,supporting,buy three blends guide,buy three blends guide,/products/hair-scalp-herbal-blend,wellness tea gifting guide,buy four blends guide,88,Planned
+12,Herbal tea basics,Common brewing mistakes,supporting,common brewing mistakes,common brewing mistakes,/shop,what is a herbal infusion,choosing a herbal tea for your taste,89,Planned
+37,Ingredients,Acacia gum as a fibre source,supporting,acacia gum as a fibre source,acacia gum as a fibre source,/products/daily-immunity-tea,tulsi in Indian kitchens,nettle leaf introduction,90,Planned
+62,Ayurveda and daily routine,Journaling with tea,supporting,journaling with tea,journaling with tea,/products/daily-immunity-tea,introduction to Ayurveda,breathing pause before a cup,91,Planned
+87,Preventive wellness habits,Desk stretching routine,supporting,desk stretching routine,desk stretching routine,/products/digestive-fibre-infusion,what preventive health care means,healthy ageing habits,92,Planned
+112,Calm and evenings,Loneliness and shared cups,supporting,loneliness and shared cups,loneliness and shared cups,/products/calm-relax-herbal-blend,creating a bedtime ritual,calm during exam season,93,Planned
+137,Tea that travels,Beach holiday iced infusion,supporting,beach holiday iced infusion,beach holiday iced infusion,/shop,packing tea for flights,monsoon travel pouch,94,Planned
+162,"Chai, kahwa and recipes",Hotel style tea ratios,supporting,hotel style tea ratios,hotel style tea ratios,/products/kashmiri-kahwa,classic kahwa recipe,cutting chai in Mumbai,95,Planned
+187,"Gifting, hair care and club",Buy four blends guide,supporting,buy four blends guide,buy four blends guide,/products/hair-scalp-herbal-blend,wellness tea gifting guide,tea club benefits,96,Planned
+13,Herbal tea basics,Choosing a herbal tea for your taste,supporting,choosing a herbal tea for your taste,choosing a herbal tea for your taste,/shop,what is a herbal infusion,herbal tea glossary,97,Planned
+38,Ingredients,Nettle leaf introduction,supporting,nettle leaf introduction,nettle leaf introduction,/products/daily-immunity-tea,tulsi in Indian kitchens,rosemary in a cup,98,Planned
+63,Ayurveda and daily routine,Breathing pause before a cup,supporting,breathing pause before a cup,breathing pause before a cup,/products/daily-immunity-tea,introduction to Ayurveda,gratitude ritual,99,Planned
+88,Preventive wellness habits,Healthy ageing habits,supporting,healthy ageing habits,healthy ageing habits,/products/digestive-fibre-infusion,what preventive health care means,screen time and rest,100,Planned
+113,Calm and evenings,Calm during exam season,supporting,calm during exam season,calm during exam season,/products/calm-relax-herbal-blend,creating a bedtime ritual,transitioning out of work from home,101,Planned
+138,Tea that travels,Monsoon travel pouch,supporting,monsoon travel pouch,monsoon travel pouch,/shop,packing tea for flights,business trip routine,102,Planned
+163,"Chai, kahwa and recipes",Cutting chai in Mumbai,supporting,cutting chai in Mumbai,cutting chai in Mumbai,/products/kashmiri-kahwa,classic kahwa recipe,monsoon chai snacks,103,Planned
+188,"Gifting, hair care and club",Tea club benefits,supporting,tea club benefits,tea club benefits,/products/hair-scalp-herbal-blend,wellness tea gifting guide,monthly tea calendar,104,Planned
+14,Herbal tea basics,Herbal tea glossary,supporting,herbal tea glossary,herbal tea glossary,/shop,what is a herbal infusion,tea strainers and infusers,105,Planned
+39,Ingredients,Rosemary in a cup,supporting,rosemary in a cup,rosemary in a cup,/products/daily-immunity-tea,tulsi in Indian kitchens,cardamom in chai,106,Planned
+64,Ayurveda and daily routine,Gratitude ritual,supporting,gratitude ritual,gratitude ritual,/products/daily-immunity-tea,introduction to Ayurveda,tea and meditation,107,Planned
+89,Preventive wellness habits,Screen time and rest,supporting,screen time and rest,screen time and rest,/products/digestive-fibre-infusion,what preventive health care means,seasonal fruit and vegetables,108,Planned
+114,Calm and evenings,Transitioning out of work from home,supporting,transitioning out of work from home,transitioning out of work from home,/products/calm-relax-herbal-blend,creating a bedtime ritual,night shift routines,109,Planned
+139,Tea that travels,Business trip routine,supporting,business trip routine,business trip routine,/shop,packing tea for flights,jet lag friendly habits,110,Planned
+164,"Chai, kahwa and recipes",Monsoon chai snacks,supporting,monsoon chai snacks,monsoon chai snacks,/products/kashmiri-kahwa,classic kahwa recipe,tea with healthy snacks,111,Planned
+189,"Gifting, hair care and club",Monthly tea calendar,supporting,monthly tea calendar,monthly tea calendar,/products/hair-scalp-herbal-blend,wellness tea gifting guide,nettle and rosemary blend guide,112,Planned
+15,Herbal tea basics,Tea strainers and infusers,supporting,tea strainers and infusers,tea strainers and infusers,/shop,what is a herbal infusion,teapot care and cleaning,113,Planned
+40,Ingredients,Cardamom in chai,supporting,cardamom in chai,cardamom in chai,/products/daily-immunity-tea,tulsi in Indian kitchens,clove in spiced tea,114,Planned
+65,Ayurveda and daily routine,Tea and meditation,supporting,tea and meditation,tea and meditation,/products/daily-immunity-tea,introduction to Ayurveda,weekend reset routine,115,Planned
+90,Preventive wellness habits,Seasonal fruit and vegetables,supporting,seasonal fruit and vegetables,seasonal fruit and vegetables,/products/digestive-fibre-infusion,what preventive health care means,reading nutrition labels,116,Planned
+115,Calm and evenings,Night shift routines,supporting,night shift routines,night shift routines,/products/calm-relax-herbal-blend,creating a bedtime ritual,rainy evening ritual,117,Planned
+140,Tea that travels,Jet lag friendly habits,supporting,jet lag friendly habits,jet lag friendly habits,/shop,packing tea for flights,family travel tea box,118,Planned
+165,"Chai, kahwa and recipes",Tea with healthy snacks,supporting,tea with healthy snacks,tea with healthy snacks,/products/kashmiri-kahwa,classic kahwa recipe,spiced milk with tea masala,119,Planned
+190,"Gifting, hair care and club",Nettle and rosemary blend guide,supporting,nettle and rosemary blend guide,nettle and rosemary blend guide,/products/hair-scalp-herbal-blend,wellness tea gifting guide,self care Sunday,120,Planned
+16,Herbal tea basics,Teapot care and cleaning,supporting,teapot care and cleaning,teapot care and cleaning,/shop,what is a herbal infusion,how many cups from one pack,121,Planned
+41,Ingredients,Clove in spiced tea,supporting,clove in spiced tea,clove in spiced tea,/products/daily-immunity-tea,tulsi in Indian kitchens,black pepper in blends,122,Planned
+66,Ayurveda and daily routine,Weekend reset routine,supporting,weekend reset routine,weekend reset routine,/products/daily-immunity-tea,introduction to Ayurveda,monsoon kitchen habits,123,Planned
+91,Preventive wellness habits,Reading nutrition labels,supporting,reading nutrition labels,reading nutrition labels,/products/digestive-fibre-infusion,what preventive health care means,building habits that last,124,Planned
+116,Calm and evenings,Rainy evening ritual,supporting,rainy evening ritual,rainy evening ritual,/products/calm-relax-herbal-blend,creating a bedtime ritual,winter night ritual,125,Planned
+141,Tea that travels,Family travel tea box,supporting,family travel tea box,family travel tea box,/shop,packing tea for flights,minimalist travel kit,126,Planned
+166,"Chai, kahwa and recipes",Spiced milk with tea masala,supporting,spiced milk with tea masala,spiced milk with tea masala,/products/kashmiri-kahwa,classic kahwa recipe,baking with tea masala,127,Planned
+191,"Gifting, hair care and club",Self care Sunday,supporting,self care Sunday,self care Sunday,/products/hair-scalp-herbal-blend,wellness tea gifting guide,scalp care habits,128,Planned
+17,Herbal tea basics,How many cups from one pack,supporting,how many cups from one pack,how many cups from one pack,/shop,what is a herbal infusion,sweetening tea thoughtfully,129,Planned
+42,Ingredients,Black pepper in blends,supporting,black pepper in blends,black pepper in blends,/products/daily-immunity-tea,tulsi in Indian kitchens,saffron in kahwa,130,Planned
+67,Ayurveda and daily routine,Monsoon kitchen habits,supporting,monsoon kitchen habits,monsoon kitchen habits,/products/daily-immunity-tea,introduction to Ayurveda,winter kitchen habits,131,Planned
+92,Preventive wellness habits,Building habits that last,supporting,building habits that last,building habits that last,/products/digestive-fibre-infusion,what preventive health care means,weekly meal planning,132,Planned
+117,Calm and evenings,Winter night ritual,supporting,winter night ritual,winter night ritual,/products/calm-relax-herbal-blend,creating a bedtime ritual,summer night ritual,133,Planned
+142,Tea that travels,Minimalist travel kit,supporting,minimalist travel kit,minimalist travel kit,/shop,packing tea for flights,picnic tea ideas,134,Planned
+167,"Chai, kahwa and recipes",Baking with tea masala,supporting,baking with tea masala,baking with tea masala,/products/kashmiri-kahwa,classic kahwa recipe,masala chai ice lollies,135,Planned
+192,"Gifting, hair care and club",Scalp care habits,supporting,scalp care habits,scalp care habits,/products/hair-scalp-herbal-blend,wellness tea gifting guide,diet variety and hair care,136,Planned
+18,Herbal tea basics,Sweetening tea thoughtfully,supporting,sweetening tea thoughtfully,sweetening tea thoughtfully,/shop,what is a herbal infusion,herbal tea with lemon,137,Planned
+43,Ingredients,Saffron in kahwa,supporting,saffron in kahwa,saffron in kahwa,/products/daily-immunity-tea,tulsi in Indian kitchens,almonds with kahwa,138,Planned
+68,Ayurveda and daily routine,Winter kitchen habits,supporting,winter kitchen habits,winter kitchen habits,/products/daily-immunity-tea,introduction to Ayurveda,summer cooling habits,139,Planned
+93,Preventive wellness habits,Weekly meal planning,supporting,weekly meal planning,weekly meal planning,/products/digestive-fibre-infusion,what preventive health care means,healthy snacking with tea,140,Planned
+118,Calm and evenings,Summer night ritual,supporting,summer night ritual,summer night ritual,/products/calm-relax-herbal-blend,creating a bedtime ritual,mindful dishwashing and closing the day,141,Planned
+143,Tea that travels,Picnic tea ideas,supporting,picnic tea ideas,picnic tea ideas,/shop,packing tea for flights,camping brew guide,142,Planned
+168,"Chai, kahwa and recipes",Masala chai ice lollies,supporting,masala chai ice lollies,masala chai ice lollies,/products/kashmiri-kahwa,classic kahwa recipe,herbal mocktail,143,Planned
+193,"Gifting, hair care and club",Diet variety and hair care,supporting,diet variety and hair care,diet variety and hair care,/products/hair-scalp-herbal-blend,wellness tea gifting guide,when hair fall needs a doctor,144,Planned
+19,Herbal tea basics,Herbal tea with lemon,supporting,herbal tea with lemon,herbal tea with lemon,/shop,what is a herbal infusion,tea tasting at home,145,Planned
+44,Ingredients,Almonds with kahwa,supporting,almonds with kahwa,almonds with kahwa,/products/daily-immunity-tea,tulsi in Indian kitchens,lemongrass flavour guide,146,Planned
+69,Ayurveda and daily routine,Summer cooling habits,supporting,summer cooling habits,summer cooling habits,/products/daily-immunity-tea,introduction to Ayurveda,spring routine,147,Planned
+94,Preventive wellness habits,Healthy snacking with tea,supporting,healthy snacking with tea,healthy snacking with tea,/products/digestive-fibre-infusion,what preventive health care means,wellness during festivals,148,Planned
+119,Calm and evenings,Mindful dishwashing and closing the day,supporting,mindful dishwashing and closing the day,mindful dishwashing and closing the day,/products/calm-relax-herbal-blend,creating a bedtime ritual,gratitude before sleep,149,Planned
+144,Tea that travels,Camping brew guide,supporting,camping brew guide,camping brew guide,/shop,packing tea for flights,travel journaling with tea,150,Planned
+169,"Chai, kahwa and recipes",Herbal mocktail,supporting,herbal mocktail,herbal mocktail,/products/kashmiri-kahwa,classic kahwa recipe,tulsi lemon cooler,151,Planned
+194,"Gifting, hair care and club",When hair fall needs a doctor,supporting,when hair fall needs a doctor,when hair fall needs a doctor,/products/hair-scalp-herbal-blend,wellness tea gifting guide,rosemary aroma ritual,152,Planned
+20,Herbal tea basics,Tea tasting at home,supporting,tea tasting at home,tea tasting at home,/shop,what is a herbal infusion,seasonal tea shelf,153,Planned
+45,Ingredients,Lemongrass flavour guide,supporting,lemongrass flavour guide,lemongrass flavour guide,/products/daily-immunity-tea,tulsi in Indian kitchens,mint in infusions,154,Planned
+70,Ayurveda and daily routine,Spring routine,supporting,spring routine,spring routine,/products/daily-immunity-tea,introduction to Ayurveda,food and tradition at home,155,Planned
+95,Preventive wellness habits,Wellness during festivals,supporting,wellness during festivals,wellness during festivals,/products/digestive-fibre-infusion,what preventive health care means,when to see a doctor,156,Planned
+120,Calm and evenings,Gratitude before sleep,supporting,gratitude before sleep,gratitude before sleep,/products/calm-relax-herbal-blend,creating a bedtime ritual,couples tea time,157,Planned
+145,Tea that travels,Travel journaling with tea,supporting,travel journaling with tea,travel journaling with tea,/shop,packing tea for flights,tea gifts for travellers,158,Planned
+170,"Chai, kahwa and recipes",Tulsi lemon cooler,supporting,tulsi lemon cooler,tulsi lemon cooler,/products/kashmiri-kahwa,classic kahwa recipe,green tea fruit cooler,159,Planned
+195,"Gifting, hair care and club",Rosemary aroma ritual,supporting,rosemary aroma ritual,rosemary aroma ritual,/products/hair-scalp-herbal-blend,wellness tea gifting guide,retailer stocking guide,160,Planned
+21,Herbal tea basics,Seasonal tea shelf,supporting,seasonal tea shelf,seasonal tea shelf,/shop,what is a herbal infusion,understanding tea aroma,161,Planned
+46,Ingredients,Mint in infusions,supporting,mint in infusions,mint in infusions,/products/daily-immunity-tea,tulsi in Indian kitchens,liquorice root cautions,162,Planned
+71,Ayurveda and daily routine,Food and tradition at home,supporting,food and tradition at home,food and tradition at home,/products/daily-immunity-tea,introduction to Ayurveda,family tea time,163,Planned
+96,Preventive wellness habits,When to see a doctor,supporting,when to see a doctor,when to see a doctor,/products/digestive-fibre-infusion,what preventive health care means,herbs and medicines: ask first,164,Planned
+121,Calm and evenings,Couples tea time,supporting,couples tea time,couples tea time,/products/calm-relax-herbal-blend,creating a bedtime ritual,evening walk habit,165,Planned
+146,Tea that travels,Tea gifts for travellers,supporting,tea gifts for travellers,tea gifts for travellers,/shop,packing tea for flights,keeping tea dry,166,Planned
+171,"Chai, kahwa and recipes",Green tea fruit cooler,supporting,green tea fruit cooler,green tea fruit cooler,/products/kashmiri-kahwa,classic kahwa recipe,storing spice blends,167,Planned
+196,"Gifting, hair care and club",Retailer stocking guide,supporting,retailer stocking guide,retailer stocking guide,/products/hair-scalp-herbal-blend,wellness tea gifting guide,cafe menu with herbal tea,168,Planned
+22,Herbal tea basics,Understanding tea aroma,supporting,understanding tea aroma,understanding tea aroma,/shop,what is a herbal infusion,sourcing and blending explained,169,Planned
+47,Ingredients,Liquorice root cautions,supporting,liquorice root cautions,liquorice root cautions,/products/daily-immunity-tea,tulsi in Indian kitchens,rose petals in tea,170,Planned
+72,Ayurveda and daily routine,Family tea time,supporting,family tea time,family tea time,/products/daily-immunity-tea,introduction to Ayurveda,slow living in a city,171,Planned
+97,Preventive wellness habits,Herbs and medicines: ask first,supporting,herbs and medicines: ask first,herbs and medicines: ask first,/products/digestive-fibre-infusion,what preventive health care means,tea during pregnancy: ask your doctor,172,Planned
+122,Calm and evenings,Evening walk habit,supporting,evening walk habit,evening walk habit,/products/calm-relax-herbal-blend,creating a bedtime ritual,what to avoid late at night,173,Planned
+147,Tea that travels,Keeping tea dry,supporting,keeping tea dry,keeping tea dry,/shop,packing tea for flights,reusable pouches,174,Planned
+172,"Chai, kahwa and recipes",Storing spice blends,supporting,storing spice blends,storing spice blends,/products/kashmiri-kahwa,classic kahwa recipe,choosing family chai,175,Planned
+197,"Gifting, hair care and club",Cafe menu with herbal tea,supporting,cafe menu with herbal tea,cafe menu with herbal tea,/products/hair-scalp-herbal-blend,wellness tea gifting guide,hotel welcome tray ideas,176,Planned
+23,Herbal tea basics,Sourcing and blending explained,supporting,sourcing and blending explained,sourcing and blending explained,/shop,what is a herbal infusion,lab testing and nutrition panels,177,Planned
+48,Ingredients,Rose petals in tea,supporting,rose petals in tea,rose petals in tea,/products/daily-immunity-tea,tulsi in Indian kitchens,herbs to check with your doctor,178,Planned
+73,Ayurveda and daily routine,Slow living in a city,supporting,slow living in a city,slow living in a city,/products/daily-immunity-tea,introduction to Ayurveda,rituals for students,179,Planned
+98,Preventive wellness habits,Tea during pregnancy: ask your doctor,supporting,tea during pregnancy: ask your doctor,tea during pregnancy: ask your doctor,/products/digestive-fibre-infusion,what preventive health care means,food safety at home,180,Planned
+123,Calm and evenings,What to avoid late at night,supporting,what to avoid late at night,what to avoid late at night,/products/calm-relax-herbal-blend,creating a bedtime ritual,how to enjoy tea without hurry,181,Planned
+148,Tea that travels,Reusable pouches,supporting,reusable pouches,reusable pouches,/shop,packing tea for flights,festival homecoming hamper,182,Planned
+173,"Chai, kahwa and recipes",Choosing family chai,supporting,choosing family chai,choosing family chai,/products/kashmiri-kahwa,classic kahwa recipe,tea stall strength guide,183,Planned
+198,"Gifting, hair care and club",Hotel welcome tray ideas,supporting,hotel welcome tray ideas,hotel welcome tray ideas,/products/hair-scalp-herbal-blend,wellness tea gifting guide,bulk order questions,184,Planned
+24,Herbal tea basics,Lab testing and nutrition panels,supporting,lab testing and nutrition panels,lab testing and nutrition panels,/shop,what is a herbal infusion,herbal tea questions answered,185,Planned
+49,Ingredients,Herbs to check with your doctor,supporting,herbs to check with your doctor,herbs to check with your doctor,/products/daily-immunity-tea,tulsi in Indian kitchens,how botanicals are dried,186,Planned
+74,Ayurveda and daily routine,Rituals for students,supporting,rituals for students,rituals for students,/products/daily-immunity-tea,introduction to Ayurveda,rituals for working parents,187,Planned
+99,Preventive wellness habits,Food safety at home,supporting,food safety at home,food safety at home,/products/digestive-fibre-infusion,what preventive health care means,a simple wellness diary,188,Planned
+124,Calm and evenings,How to enjoy tea without hurry,supporting,how to enjoy tea without hurry,how to enjoy tea without hurry,/products/calm-relax-herbal-blend,creating a bedtime ritual,when sleep trouble needs a doctor,189,Planned
+149,Tea that travels,Festival homecoming hamper,supporting,festival homecoming hamper,festival homecoming hamper,/shop,packing tea for flights,remembering places through flavour,190,Planned
+174,"Chai, kahwa and recipes",Tea stall strength guide,supporting,tea stall strength guide,tea stall strength guide,/products/kashmiri-kahwa,classic kahwa recipe,festive tea table,191,Planned
+199,"Gifting, hair care and club",Bulk order questions,supporting,bulk order questions,bulk order questions,/products/hair-scalp-herbal-blend,wellness tea gifting guide,our brand story,192,Planned
+25,Herbal tea basics,Herbal tea questions answered,supporting,herbal tea questions answered,herbal tea questions answered,/shop,what is a herbal infusion,herbal infusion vs true tea,193,Planned
+50,Ingredients,How botanicals are dried,supporting,how botanicals are dried,how botanicals are dried,/products/daily-immunity-tea,tulsi in Indian kitchens,holy basil flavour guide,194,Planned
+75,Ayurveda and daily routine,Rituals for working parents,supporting,rituals for working parents,rituals for working parents,/products/daily-immunity-tea,introduction to Ayurveda,dinacharya morning routine,195,Planned
+100,Preventive wellness habits,A simple wellness diary,supporting,a simple wellness diary,a simple wellness diary,/products/digestive-fibre-infusion,what preventive health care means,why regular check ups matter,196,Planned
+125,Calm and evenings,When sleep trouble needs a doctor,supporting,when sleep trouble needs a doctor,when sleep trouble needs a doctor,/products/calm-relax-herbal-blend,creating a bedtime ritual,caffeine free drinks for evenings,197,Planned
+150,Tea that travels,Remembering places through flavour,supporting,remembering places through flavour,remembering places through flavour,/shop,packing tea for flights,tea in a hotel room,198,Planned
+175,"Chai, kahwa and recipes",Festive tea table,supporting,festive tea table,festive tea table,/products/kashmiri-kahwa,classic kahwa recipe,iced kahwa,199,Planned
+200,"Gifting, hair care and club",Our brand story,supporting,our brand story,our brand story,/products/hair-scalp-herbal-blend,wellness tea gifting guide,Diwali tea hamper,200,Planned
