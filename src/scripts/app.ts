@@ -1,6 +1,7 @@
 import { products as catalogProducts, type Product } from '../data/products';
 import { sampleOrders, type Order } from '../data/orders';
 import { discountCodes } from '../data/offers';
+import type { BlogPlanRow } from '../utils/csv';
 
 const BASE = import.meta.env.BASE_URL;
 const KEYS = {
@@ -641,12 +642,88 @@ function hydrateAdmin(): void {
   renderDashboard();
   renderSimpleRecords();
   const planner = root.querySelector<HTMLElement>('[data-content-planner]');
-  if (planner && !planner.textContent?.trim()) fetch(`${BASE}data/ekashaa-200-blog-plan.csv`).then((response) => {
-    if (!response.ok) return;
-    return response.text();
-  }).then((csv) => {
-    if (csv && planner) planner.innerHTML = `<p class="eyebrow">Content planner file found</p><pre class="mt-3 overflow-auto whitespace-pre-wrap text-xs">${esc(csv)}</pre>`;
-  }).catch(() => undefined);
+  const plannerDataEl = planner?.querySelector<HTMLScriptElement>('[data-planner-data]');
+  if (planner && plannerDataEl?.textContent) {
+    let rows: BlogPlanRow[] = [];
+    try {
+      rows = JSON.parse(plannerDataEl.textContent) as BlogPlanRow[];
+    } catch {
+      rows = [];
+    }
+    const searchInput = planner.querySelector<HTMLInputElement>('[data-planner-search]');
+    const clusterSelect = planner.querySelector<HTMLSelectElement>('[data-planner-cluster]');
+    const statusSelect = planner.querySelector<HTMLSelectElement>('[data-planner-status]');
+    const sortSelect = planner.querySelector<HTMLSelectElement>('[data-planner-sort]');
+    const body = planner.querySelector<HTMLElement>('[data-planner-body]');
+    const countEl = planner.querySelector<HTMLElement>('[data-planner-count]');
+    const pageEl = planner.querySelector<HTMLElement>('[data-planner-page]');
+    const prevBtn = planner.querySelector<HTMLButtonElement>('[data-planner-prev]');
+    const nextBtn = planner.querySelector<HTMLButtonElement>('[data-planner-next]');
+    const pageSize = 25;
+    let currentPage = 1;
+
+    const renderPlanner = (resetPage = false): void => {
+      if (resetPage) currentPage = 1;
+      const term = (searchInput?.value ?? '').trim().toLowerCase();
+      const cluster = clusterSelect?.value ?? '';
+      const status = statusSelect?.value ?? '';
+      const sortDir = sortSelect?.value === 'desc' ? 'desc' : 'asc';
+
+      const filtered = rows.filter((row) => {
+        if (cluster && row.cluster !== cluster) return false;
+        if (status && row.status !== status) return false;
+        if (!term) return true;
+        return `${row.id} ${row.cluster} ${row.workingTitle} ${row.type} ${row.targetKeyword} ${row.productLink} ${row.linkToPillar} ${row.linkToRelatedPost} ${row.status}`
+          .toLowerCase()
+          .includes(term);
+      }).sort((a, b) => sortDir === 'desc' ? b.publishOrder - a.publishOrder : a.publishOrder - b.publishOrder);
+
+      const total = filtered.length;
+      const totalPages = Math.max(1, Math.ceil(total / pageSize));
+      currentPage = Math.max(1, Math.min(currentPage, totalPages));
+      const startIndex = (currentPage - 1) * pageSize;
+      const pageRows = filtered.slice(startIndex, startIndex + pageSize);
+
+      if (body) {
+        body.innerHTML = pageRows.length
+          ? pageRows.map((row) => {
+              const linkHtml = row.productLink.startsWith('/')
+                ? `<a class="underline text-[#153d32]" href="${esc(`${BASE}${row.productLink.slice(1)}`)}">${esc(row.productLink)}</a>`
+                : esc(row.productLink);
+              return `<tr class="border-t border-[#dedfd3] align-top">
+                <td class="p-3 whitespace-nowrap">${row.publishOrder}</td>
+                <td class="p-3 whitespace-nowrap">${row.id}</td>
+                <td class="p-3">${esc(row.cluster)}</td>
+                <td class="p-3 font-medium">${esc(row.workingTitle)}</td>
+                <td class="p-3 whitespace-nowrap">${esc(row.type)}</td>
+                <td class="p-3">${esc(row.targetKeyword)}</td>
+                <td class="p-3 whitespace-nowrap">${linkHtml}</td>
+                <td class="p-3">${esc(row.linkToPillar)}</td>
+                <td class="p-3">${esc(row.linkToRelatedPost)}</td>
+                <td class="p-3 whitespace-nowrap">${esc(row.status)}</td>
+              </tr>`;
+            }).join('')
+          : '<tr><td class="p-4 muted" colspan="10">No matching rows in the content planner.</td></tr>';
+      }
+
+      if (countEl) {
+        countEl.textContent = total
+          ? `Showing ${startIndex + 1}–${startIndex + pageRows.length} of ${total}`
+          : 'Showing 0 of 0';
+      }
+      if (pageEl) pageEl.textContent = `Page ${currentPage} of ${totalPages}`;
+      if (prevBtn) prevBtn.disabled = currentPage <= 1;
+      if (nextBtn) nextBtn.disabled = currentPage >= totalPages;
+    };
+
+    searchInput?.addEventListener('input', () => renderPlanner(true));
+    clusterSelect?.addEventListener('change', () => renderPlanner(true));
+    statusSelect?.addEventListener('change', () => renderPlanner(true));
+    sortSelect?.addEventListener('change', () => renderPlanner(true));
+    prevBtn?.addEventListener('click', () => { currentPage -= 1; renderPlanner(false); });
+    nextBtn?.addEventListener('click', () => { currentPage += 1; renderPlanner(false); });
+    renderPlanner(false);
+  }
   const linksCheck = root.querySelector<HTMLElement>('[data-seo-links]');
   if (linksCheck) {
     const pages = ['/', '/shop/', '/bundle/', '/cart/', '/checkout/', '/club/', '/offers/', '/our-story/', '/journal/', '/faq/', '/contact/', '/policies/'];
