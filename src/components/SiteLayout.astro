@@ -31,7 +31,7 @@ const base = import.meta.env.BASE_URL;
           <a href={`${base}shop/`}>Shop</a><a href={`${base}bundle/`}>Build a bundle</a><a href={`${base}our-story/`}>Our story</a><a href={`${base}journal/`}>Journal</a>
         </nav>
         <div class="flex items-center gap-3">
-          <a class="text-sm" href={`${base}cart/`}>Bag <span data-cart-count aria-live="polite">0</span></a>
+          <a class="whitespace-nowrap text-sm" href={`${base}cart/`}>Bag <span data-cart-count aria-live="polite">0</span></a>
           <button class="btn btn-light px-3 py-2 md:hidden" type="button" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle>Menu</button>
         </div>
       </div>

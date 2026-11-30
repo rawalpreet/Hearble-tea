@@ -9,7 +9,9 @@ export function getStaticPaths() {
 }
 const { product } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const relatedProducts = products.filter((item) => item.id !== product.id && item.category === product.category).slice(0, 3);
+const sameCategory = products.filter((item) => item.id !== product.id && item.category === product.category);
+const others = products.filter((item) => item.id !== product.id && item.category !== product.category);
+const relatedProducts = [...sameCategory, ...others].slice(0, 3);
 const relatedBlogs = blogs.filter((blog) => product.blogSlugs.includes(blog.slug));
 const canonical = new URL(`${base}product/${product.slug}/`, Astro.site);
 const productSchema = {
@@ -30,7 +32,7 @@ const breadcrumbSchema = { '@context': 'https://schema.org', '@type': 'Breadcrum
   <script type="application/ld+json" set:html={JSON.stringify(productSchema)}></script>
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)}></script>
   <section class="wrap grid gap-9 py-8 md:grid-cols-2 md:py-14" data-product-detail data-product-id={product.id}>
-    <ProductArt tone={product.color} label={`Original botanical illustration for ${product.name}`} />
+    <ProductArt tone={product.color} art={product.image} label={`Original botanical illustration for ${product.name}`} />
     <div class="py-2">
       <p class="eyebrow">{product.category} · EKASHAA</p><h1 class="mt-3 text-5xl" data-detail-name>{product.name}</h1>
       <p class="mt-5 text-lg" data-detail-tagline>{product.tagline}</p><p class="muted mt-3" data-detail-description>{product.description}</p>

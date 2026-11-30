@@ -30,7 +30,7 @@ export const products: Product[] = [
     stock: 24,
     image: 'botanical-sunrise',
     color: 'saffron',
-    category: 'Herbal tea',
+    category: 'Herbal infusion with green tea',
     blogSlugs: ['a-cup-for-your-morning-ritual', 'a-gentler-evening-tea-ritual'],
   },
   {
@@ -44,7 +44,7 @@ export const products: Product[] = [
     stock: 18,
     image: 'botanical-leaf',
     color: 'sage',
-    category: 'Herbal tea',
+    category: 'Herbal blend with green tea',
     blogSlugs: ['tea-and-the-art-of-slowing-down', 'everyday-herbal-tea-notes'],
   },
   {
@@ -58,7 +58,7 @@ export const products: Product[] = [
     stock: 16,
     image: 'botanical-moon',
     color: 'lavender',
-    category: 'Herbal tea',
+    category: 'Herbal infusion',
     blogSlugs: ['a-gentler-evening-tea-ritual', 'tea-and-the-art-of-slowing-down'],
   },
   {
@@ -100,7 +100,7 @@ export const products: Product[] = [
     stock: 30,
     image: 'botanical-spice',
     color: 'saffron',
-    category: 'Tea essentials',
+    category: 'Chai spice',
     blogSlugs: ['everyday-herbal-tea-notes', 'a-cup-for-your-morning-ritual'],
   },
   {

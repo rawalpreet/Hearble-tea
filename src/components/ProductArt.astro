@@ -1,13 +1,89 @@
 ---
-const { tone = 'sage', label = 'Illustrated tea leaves' } = Astro.props;
+const { tone = 'sage', label = 'Illustrated tea leaves', art = 'botanical-leaf', plain = false } = Astro.props;
 ---
-<div class={`product-art art-${tone}`} role="img" aria-label={label}>
-  <svg viewBox="0 0 280 210" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M140 183C141 143 136 92 141 35" stroke="#315B3F" stroke-width="2"/>
-    <path d="M140 143C91 148 63 120 62 81C102 79 135 99 140 143Z" fill="#73916B" stroke="#315B3F" stroke-width="2"/>
-    <path d="M141 112C187 114 218 88 218 52C180 49 150 69 141 112Z" fill="#A2B38A" stroke="#315B3F" stroke-width="2"/>
-    <path d="M139 83C111 77 97 55 103 29C130 34 145 52 139 83Z" fill="#C5AE72" stroke="#315B3F" stroke-width="2"/>
-    <path d="M82 89L131 134M202 61L151 103M112 39L136 73" stroke="#315B3F" stroke-width="1.5"/>
-    <circle cx="142" cy="176" r="6" fill="#D89032"/>
-  </svg>
-</div>
+{plain ? (
+  <div class="flex items-center justify-center py-6" role="img" aria-label={label}>
+    <svg class="h-auto w-full max-w-[280px]" viewBox="0 0 280 230" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <circle cx="140" cy="112" r="78" fill="#E6EAD8" opacity="0.7" />
+      <circle cx="176" cy="76" r="24" fill="#EAB896" opacity="0.65" />
+      <path d="M140 202C140 150 137 92 142 32" stroke="#153D32" stroke-width="2.4" stroke-linecap="round" />
+      <path d="M140 156C88 159 58 128 58 86C100 84 134 108 140 156Z" fill="#6B7D4E" stroke="#153D32" stroke-width="2" />
+      <path d="M141 120C192 122 224 94 224 54C184 52 152 74 141 120Z" fill="#A2B38A" stroke="#153D32" stroke-width="2" />
+      <path d="M139 86C108 79 93 54 100 26C130 31 146 51 139 86Z" fill="#D89032" stroke="#153D32" stroke-width="2" />
+      <path d="M78 96L132 146M206 64L151 110M110 38L136 74" stroke="#153D32" stroke-width="1.5" stroke-linecap="round" />
+      <circle cx="140" cy="198" r="5" fill="#D89032" />
+    </svg>
+  </div>
+) : (
+  <div class={`product-art art-${tone}`} role="img" aria-label={label}>
+    {art === 'botanical-sunrise' ? (
+      <svg viewBox="0 0 280 210" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="140" cy="112" r="52" fill="#EAB896" opacity="0.7" />
+        <path d="M72 146H208" stroke="#153D32" stroke-width="2" stroke-linecap="round" />
+        <path d="M140 176V52" stroke="#153D32" stroke-width="2.2" stroke-linecap="round" />
+        <path d="M140 144C102 144 82 120 84 92C112 92 136 112 140 144Z" fill="#D89032" stroke="#153D32" stroke-width="2" />
+        <path d="M140 124C178 124 198 100 196 72C168 72 144 92 140 124Z" fill="#6B7D4E" stroke="#153D32" stroke-width="2" />
+        <circle cx="140" cy="46" r="8" fill="#D89032" stroke="#153D32" stroke-width="1.8" />
+      </svg>
+    ) : art === 'botanical-moon' ? (
+      <svg viewBox="0 0 280 210" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M168 48C144 54 128 76 128 102C128 132 152 156 182 156C190 156 198 154 204 150C194 166 176 176 156 176C122 176 96 148 96 114C96 80 124 50 168 48Z" fill="#EAB896" stroke="#153D32" stroke-width="2" />
+        <path d="M98 164C106 126 118 96 138 72" stroke="#153D32" stroke-width="2" stroke-linecap="round" />
+        <ellipse cx="116" cy="108" rx="14" ry="8" transform="rotate(-25 116 108)" fill="#6B7D4E" stroke="#153D32" stroke-width="1.8" />
+        <ellipse cx="128" cy="134" rx="16" ry="9" transform="rotate(18 128 134)" fill="#A2B38A" stroke="#153D32" stroke-width="1.8" />
+        <circle cx="182" cy="72" r="4" fill="#D89032" />
+        <circle cx="202" cy="96" r="3" fill="#6B7D4E" />
+      </svg>
+    ) : art === 'botanical-fern' ? (
+      <svg viewBox="0 0 280 210" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M140 182C136 132 138 82 148 34" stroke="#153D32" stroke-width="2.2" stroke-linecap="round" />
+        <path d="M138 150C106 144 86 128 76 108C104 106 126 120 138 150Z" fill="#6B7D4E" stroke="#153D32" stroke-width="1.8" />
+        <path d="M140 124C174 120 196 104 206 84C178 82 154 96 140 124Z" fill="#8A9B68" stroke="#153D32" stroke-width="1.8" />
+        <path d="M140 100C112 94 96 78 90 60C114 60 132 74 140 100Z" fill="#A2B38A" stroke="#153D32" stroke-width="1.8" />
+        <path d="M144 74C168 70 184 58 190 42C168 42 152 54 144 74Z" fill="#EAB896" stroke="#153D32" stroke-width="1.8" />
+        <circle cx="148" cy="34" r="5" fill="#D89032" />
+      </svg>
+    ) : art === 'botanical-kahwa' ? (
+      <svg viewBox="0 0 280 210" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M84 114H196C196 150 172 172 140 172C108 172 84 150 84 114Z" fill="#EAB896" stroke="#153D32" stroke-width="2.2" />
+        <path d="M196 122C212 122 220 134 214 146C208 156 196 156 188 152" stroke="#153D32" stroke-width="2.2" stroke-linecap="round" />
+        <path d="M116 96C112 80 124 70 120 52" stroke="#6B7D4E" stroke-width="2" stroke-linecap="round" />
+        <path d="M142 94C138 76 150 66 146 46" stroke="#D89032" stroke-width="2" stroke-linecap="round" />
+        <path d="M166 96C162 80 174 70 170 52" stroke="#6B7D4E" stroke-width="2" stroke-linecap="round" />
+        <ellipse cx="140" cy="114" rx="56" ry="8" fill="#D89032" stroke="#153D32" stroke-width="1.8" />
+      </svg>
+    ) : art === 'botanical-spice' ? (
+      <svg viewBox="0 0 280 210" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M140 46L152 88L194 78L164 108L192 140L150 130L140 172L130 130L88 140L116 108L86 78L128 88Z" fill="#D89032" stroke="#153D32" stroke-width="2" />
+        <circle cx="140" cy="108" r="14" fill="#EAB896" stroke="#153D32" stroke-width="2" />
+        <ellipse cx="76" cy="158" rx="14" ry="8" transform="rotate(-20 76 158)" fill="#6B7D4E" stroke="#153D32" stroke-width="1.8" />
+        <ellipse cx="204" cy="158" rx="14" ry="8" transform="rotate(20 204 158)" fill="#6B7D4E" stroke="#153D32" stroke-width="1.8" />
+      </svg>
+    ) : art === 'botanical-kadak' ? (
+      <svg viewBox="0 0 280 210" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="92" y="66" width="96" height="104" rx="14" fill="#EAB896" stroke="#153D32" stroke-width="2.2" />
+        <path d="M92 94H188" stroke="#153D32" stroke-width="2" />
+        <path d="M114 66V50H166V66" stroke="#153D32" stroke-width="2.2" />
+        <path d="M140 150C122 144 114 128 118 110C134 114 142 128 140 150Z" fill="#6B7D4E" stroke="#153D32" stroke-width="1.8" />
+        <path d="M140 150C158 144 166 128 162 110C146 114 138 128 140 150Z" fill="#D89032" stroke="#153D32" stroke-width="1.8" />
+      </svg>
+    ) : art === 'botanical-hotel' ? (
+      <svg viewBox="0 0 280 210" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M78 134C78 96 106 72 140 72C174 72 202 96 202 134V164H78V134Z" fill="#E6EAD8" stroke="#153D32" stroke-width="2.2" />
+        <path d="M202 104C220 104 228 120 218 136C212 146 202 148 202 148" stroke="#153D32" stroke-width="2.2" stroke-linecap="round" />
+        <path d="M78 116L58 98V118L78 132" fill="#EAB896" stroke="#153D32" stroke-width="2" />
+        <circle cx="140" cy="60" r="10" fill="#D89032" stroke="#153D32" stroke-width="2" />
+        <path d="M114 134H166" stroke="#6B7D4E" stroke-width="2.2" stroke-linecap="round" />
+      </svg>
+    ) : (
+      <svg viewBox="0 0 280 210" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M140 183C141 143 136 92 141 35" stroke="#153D32" stroke-width="2"/>
+        <path d="M140 143C91 148 63 120 62 81C102 79 135 99 140 143Z" fill="#6B7D4E" stroke="#153D32" stroke-width="2"/>
+        <path d="M141 112C187 114 218 88 218 52C180 49 150 69 141 112Z" fill="#A2B38A" stroke="#153D32" stroke-width="2"/>
+        <path d="M139 83C111 77 97 55 103 29C130 34 145 52 139 83Z" fill="#EAB896" stroke="#153D32" stroke-width="2"/>
+        <path d="M82 89L131 134M202 61L151 103M112 39L136 73" stroke="#153D32" stroke-width="1.5"/>
+        <circle cx="142" cy="176" r="6" fill="#D89032"/>
+      </svg>
+    )}
+  </div>
+)}

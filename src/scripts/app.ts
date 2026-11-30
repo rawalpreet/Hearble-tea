@@ -153,13 +153,13 @@ function hydrateShop(): void {
   if (grid) {
     getProducts().filter((product) => product.custom && !grid.querySelector(`[data-product-id="${CSS.escape(product.id)}"]`)).forEach((product) => {
       const card = document.createElement('article');
-      card.className = 'card overflow-hidden';
+      card.className = 'card flex h-full flex-col overflow-hidden';
       card.dataset.productCard = '';
       card.dataset.productId = product.id;
-      card.innerHTML = `<a class="block no-underline" data-product-link href="${BASE}product/?slug=${encodeURIComponent(product.slug)}">
-        <div class="product-art art-${esc(product.color)}" role="img" aria-label="Original botanical illustration for ${esc(product.name)}"><svg viewBox="0 0 280 210" aria-hidden="true"><path d="M140 183V35M140 143C91 148 63 120 62 81C102 79 135 99 140 143ZM141 112C187 114 218 88 218 52C180 49 150 69 141 112Z" fill="#73916B" stroke="#315B3F" stroke-width="2"/></svg></div>
-        <div class="p-5"><p class="eyebrow">${esc(product.category)}</p><h2 class="serif mt-2 text-2xl" data-product-name>${esc(product.name)}</h2><p class="muted mt-2 min-h-12 text-sm">${esc(product.tagline)}</p><p class="mt-4 font-bold text-[#153d32]" data-product-price>${money(product.variants[0].price)}</p></div></a>
-        <div class="flex items-center justify-between border-t border-[#dedfd3] px-5 py-3"><span class="text-xs text-[#64736a]" data-product-stock>${product.stock > 0 ? `In stock (${product.stock})` : 'Out of stock'}</span><button class="btn btn-light px-3 py-2 text-sm" type="button" data-add-product data-product-id="${esc(product.id)}" ${product.stock <= 0 ? 'disabled' : ''}>Add</button></div>`;
+      card.innerHTML = `<a class="flex flex-1 flex-col no-underline" data-product-link href="${BASE}product/?slug=${encodeURIComponent(product.slug)}">
+        <div class="product-art art-${esc(product.color)}" role="img" aria-label="Original botanical illustration for ${esc(product.name)}"><svg viewBox="0 0 280 210" aria-hidden="true"><path d="M140 183V35M140 143C91 148 63 120 62 81C102 79 135 99 140 143ZM141 112C187 114 218 88 218 52C180 49 150 69 141 112Z" fill="#6B7D4E" stroke="#153D32" stroke-width="2"/></svg></div>
+        <div class="flex flex-1 flex-col p-4"><p class="eyebrow">${esc(product.category)}</p><h2 class="serif product-title mt-1.5" data-product-name>${esc(product.name)}</h2><p class="muted mt-1.5 text-sm">${esc(product.tagline)}</p><p class="mt-auto pt-3 font-bold text-[#153d32]" data-product-price>${money(product.variants[0].price)}</p></div></a>
+        <div class="mt-auto flex items-center justify-between border-t border-[#dedfd3] px-4 py-2.5"><span class="text-xs text-[#64736a]" data-product-stock>${product.stock > 0 ? `In stock (${product.stock})` : 'Out of stock'}</span><button class="btn btn-light !min-h-9 px-3 py-1.5 text-sm" type="button" data-add-product data-product-id="${esc(product.id)}" ${product.stock <= 0 ? 'disabled' : ''}>Add</button></div>`;
       grid.append(card);
     });
   }

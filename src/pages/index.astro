@@ -15,11 +15,11 @@ const base = import.meta.env.BASE_URL;
         <div class="mt-9 flex flex-wrap gap-3"><a class="btn !border-[#f4bd63] !bg-[#d89032] !text-[#102c24]" href={`${base}shop/`}>Explore the tea shelf</a><a class="btn !border-white/50 !bg-transparent" href={`${base}our-story/`}>Our story</a></div>
         <p class="mt-7 text-xs tracking-wide text-[#d3dccf]">A small-batch point of view. A familiar welcome.</p>
       </div>
-      <div class="relative mx-auto w-full max-w-[500px]">
-        <div class="absolute inset-8 rounded-full border border-[#f4bd63]/40"></div>
-        <div class="relative rounded-[48%_48%_4px_4px] bg-[#eee6d0] p-8 shadow-2xl md:p-12">
-          <ProductArt tone="saffron" label="Original illustration of a tea sprig against warm cream" />
-          <div class="absolute bottom-4 left-1/2 -translate-x-1/2 whitespace-nowrap bg-[#fffdf7] px-5 py-3 text-center shadow"><span class="eyebrow">Take the long way</span><p class="serif mt-1 text-xl text-[#153d32]">One good cup at a time</p></div>
+      <div class="relative mx-auto w-full max-w-[460px]">
+        <div class="absolute inset-6 rounded-full border border-[#eab896]/45"></div>
+        <div class="relative rounded-[48%_48%_4px_4px] border border-[#eab896]/60 bg-[#eee6d0] px-8 pb-16 pt-8 shadow-2xl md:px-10 md:pb-20 md:pt-10">
+          <ProductArt plain={true} label="Original illustration of a tea sprig against warm cream" />
+          <div class="absolute bottom-4 left-1/2 -translate-x-1/2 whitespace-nowrap border border-[#eab896]/70 bg-[#fffdf7] px-5 py-2.5 text-center shadow"><span class="eyebrow">Take the long way</span><p class="serif mt-1 text-lg text-[#153d32]">One good cup at a time</p></div>
         </div>
       </div>
     </div>
@@ -34,11 +34,11 @@ const base = import.meta.env.BASE_URL;
       {products.slice(0, 4).map((product) => <ProductCard product={product} />)}
     </div>
   </section>
-  <section class="bg-[#e9eadf] py-16">
+  <section class="bg-[#e6ead8] py-12">
     <div class="wrap grid gap-8 md:grid-cols-3">
-      <div><p class="eyebrow">01 · Botanical</p><h2 class="serif mt-3 text-3xl">A considered blend.</h2><p class="muted mt-3">Ingredient notes stay clear. Anything still being checked is marked “To be confirmed”.</p></div>
-      <div><p class="eyebrow">02 · Everyday</p><h2 class="serif mt-3 text-3xl">Made for your ritual.</h2><p class="muted mt-3">Morning chai, an afternoon pause, or a cup packed for the next stop.</p></div>
-      <div><p class="eyebrow">03 · Mumbai</p><h2 class="serif mt-3 text-3xl">Rooted here.</h2><p class="muted mt-3">Asha Tea Company brings a warm, welcoming tea perspective from Mumbai.</p></div>
+      <div><p class="eyebrow">01 · Botanical</p><h2 class="serif mt-2 text-2xl">A considered blend.</h2><p class="muted mt-2">Ingredient notes stay clear. Anything still being checked is marked “To be confirmed”.</p></div>
+      <div><p class="eyebrow">02 · Everyday</p><h2 class="serif mt-2 text-2xl">Made for your ritual.</h2><p class="muted mt-2">Morning chai, an afternoon pause, or a cup packed for the next stop.</p></div>
+      <div><p class="eyebrow">03 · Mumbai</p><h2 class="serif mt-2 text-2xl">Rooted here.</h2><p class="muted mt-2">Asha Tea Company brings a warm, welcoming tea perspective from Mumbai.</p></div>
     </div>
   </section>
   <section class="section wrap">
